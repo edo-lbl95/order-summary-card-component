@@ -1,0 +1,164 @@
+:root {
+    --blue-primary-light: hsl(225, 100%, 94%);
+    --blue-primary: hsl(245, 75%, 52%);
+    --blue-neutral-light: hsl(255, 100%, 98%);
+    --blue-neutral-dark: hsl(223, 47%, 23%);
+    --gray-600: hsl(223, 47%, 23%);
+    font-family: 'Red Hat Display', sans-serif;
+    font-size: 16px;
+}
+
+body {
+    margin: 0;
+    height: 100vh;
+}
+
+/*Container*/
+
+main {
+    height: 95vh;
+    display: flex;
+    align-items: center;
+    background-image: url(images/pattern-background-mobile.svg);
+    background-color: var(--blue-primary-light);
+    background-repeat: no-repeat;
+}
+
+/*Card*/
+
+.card {
+    width: 90%;
+    max-width: 337.5px;
+    border-radius: 20px;
+    overflow: hidden;
+    background-color: var(--blue-neutral-light);
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 10px 15px 10px hsl(from var(--blue-primary) h s l / 0.1);
+}
+
+.hero-img {
+    width: 100%;
+    margin: 0;
+}
+
+.card-text {
+    margin: 0;
+    padding: 10px 25px 20px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 1.3rem;
+    font-weight: 900;
+}
+
+.description {
+    text-align: center;
+    color: hsl(from var(--gray-600) h s l / 0.7);
+    font-size: 0.9rem;
+    font-weight: 500;
+    line-height: 1.5rem;
+}
+
+.plan-component {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-radius: 10px;
+    margin: 3vh auto;
+    padding: 1vh 1vw;
+    background-color: hsl(from var(--gray-600) h s l / 0.03);
+
+}
+
+.music-icon {
+    width: 17.5%;
+}
+
+.plan-component p {
+    font-size: 0.75rem;
+    line-height: 7.5px;;
+    text-align: left;
+}
+
+.plan-name {
+    font-weight: 900;
+}
+
+.plan-price {
+    color: hsl(from var(--gray-600) h s l / 0.7);
+}
+
+.plan-component a {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--blue-primary);
+}
+
+.button-section {
+    display: flex;
+    flex-direction: column;
+    gap: 2vh;
+}
+
+button {
+    padding: 1.5vh 0;
+    border: none;
+    border-radius: 10px;
+    font-family: 'Red Hat Display', sans-serif;
+    font-weight: 700;
+}
+
+.primary {
+    background-color: var(--blue-primary);
+    color: var(--blue-neutral-light);
+    box-shadow: 5px 5px 15px hsl(from var(--blue-primary) h s l / 0.3);
+}
+
+.secondary {
+    background: none;
+    color: hsl(from var(--gray-600) h s l / 0.7);
+}
+
+/*Responsive Background*/
+
+@media (min-width: 375px) {
+    main {
+        height: 95vh;
+        display: flex;
+        align-items: center;
+        background-image: url(images/pattern-background-desktop.svg);
+        background-size: contain;
+        background-color: var(--blue-primary-light);
+        background-repeat: no-repeat;
+    }
+}
+
+/*Footer*/
+
+.attribution {
+    height: 5vh;
+    width: 100%;
+    background-color: var(--blue-neutral-dark);
+    font-size: 0.7rem;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    color: var(--blue-neutral-light);
+}
+
+.attribution a {
+    color: var(--blue-neutral-light);
+    text-decoration: none;
+    font-style: italic;
+}
+
+.attribution a:link {
+    color: var(--blue-neutral-light);
+}
+
+.attribution a:visited {
+    color: var(--blue-primary-light);
+}
